@@ -20,7 +20,7 @@
             border-radius: 10px;
             box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
         }
-        img {
+        img.profile-pic {
             border-radius: 50%;
             width: 150px;
             border: 4px solid #333;
@@ -62,12 +62,31 @@
             margin: 5px 0;
             color: #555;
         }
+        .loading, .error {
+            color: #888;
+            font-style: italic;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 15px;
+            }
+            img.profile-pic {
+                width: 100px;
+            }
+            .buttons a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <img src="https://github.com/paulfilkin.png" alt="Paul Filkin">
+        <img src="https://github.com/paulfilkin.png" alt="Paul Filkin" class="profile-pic" 
+             onerror="this.src='https://via.placeholder.com/150?text=Avatar';">
         <h1>Paul Filkin</h1>
         <p>Welcome to my GitHub Pages site. I work with technology, automation, and localisation.</p>
 
@@ -79,32 +98,76 @@
 
         <div class="repo-list" id="repo-list">
             <h2>My GitHub Repositories</h2>
+            <p class="loading" id="loading">Loading repositories...</p>
             <!-- Repositories will be injected here -->
         </div>
     </div>
 
+    <noscript>
+        <div class="container">
+            <p style="color: #e60000;">JavaScript is disabled. Please enable it to see my GitHub repositories, or visit <a href="https://github.com/paulfilkin">my GitHub profile</a> directly.</p>
+        </div>
+    </noscript>
+
     <script>
-        async function fetchRepos() {
-            try {
-                const response = await fetch('https://api.github.com/users/paulfilkin/repos');
-                const repos = await response.json();
+        // Ensure fetch is available (basic polyfill check)
+        if (!window.fetch) {
+            document.getElementById('repo-list').innerHTML = '<p class="error">Your browser is outdated. Please update it or visit <a href="https://github.com/paulfilkin">my GitHub profile</a>.</p>';
+        } else {
+            async function fetchRepos() {
                 const repoList = document.getElementById('repo-list');
+                const loading = document.getElementById('loading');
 
-                repos.forEach(repo => {
-                    const repoDiv = document.createElement('div');
-                    repoDiv.className = 'repo';
-                    repoDiv.innerHTML = `
-                        <h3><a href="${repo.html_url}" target="_blank">${repo.name}</a></h3>
-                        <p>${repo.description || 'No description available.'}</p>
-                    `;
-                    repoList.appendChild(repoDiv);
-                });
-            } catch (error) {
-                console.error('Error fetching repositories:', error);
+                try {
+                    const response = await fetch('https://api.github.com/users/paulfilkin/repos', {
+                        headers: {
+                            // Optional: Add a GitHub token here for higher rate limits (e.g., 'Authorization': 'Bearer YOUR_TOKEN')
+                        }
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`GitHub API error: ${response.status}`);
+                    }
+
+                    const repos = await response.json();
+
+                    // Clear loading message
+                    loading.remove();
+
+                    if (repos.length === 0) {
+                        repoList.innerHTML += '<p>No repositories found.</p>';
+                        return;
+                    }
+
+                    repos.forEach(repo => {
+                        const repoDiv = document.createElement('div');
+                        repoDiv.className = 'repo';
+
+                        const repoLink = document.createElement('a');
+                        repoLink.href = repo.html_url;
+                        repoLink.target = '_blank';
+                        repoLink.textContent = repo.name;
+
+                        const repoTitle = document.createElement('h3');
+                        repoTitle.appendChild(repoLink);
+
+                        const repoDesc = document.createElement('p');
+                        repoDesc.textContent = repo.description || 'No description available.';
+
+                        repoDiv.appendChild(repoTitle);
+                        repoDiv.appendChild(repoDesc);
+                        repoList.appendChild(repoDiv);
+                    });
+                } catch (error) {
+                    console.error('Error fetching repositories:', error);
+                    loading.textContent = 'Failed to load repositories. Please try again later or visit my GitHub profile.';
+                    loading.className = 'error';
+                }
             }
-        }
 
-        fetchRepos();
+            // Run the fetch function
+            fetchRepos();
+        }
     </script>
 
 </body>

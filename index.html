@@ -66,7 +66,6 @@
             color: #888;
             font-style: italic;
         }
-        /* Responsive adjustments */
         @media (max-width: 600px) {
             .container {
                 margin: 20px;
@@ -110,7 +109,6 @@
     </noscript>
 
     <script>
-        // Ensure fetch is available (basic polyfill check)
         if (!window.fetch) {
             document.getElementById('repo-list').innerHTML = '<p class="error">Your browser is outdated. Please update it or visit <a href="https://github.com/paulfilkin">my GitHub profile</a>.</p>';
         } else {
@@ -139,7 +137,15 @@
                         return;
                     }
 
-                    repos.forEach(repo => {
+                    // Filter out 'paulfilkin.github.io'
+                    const filteredRepos = repos.filter(repo => repo.name !== 'paulfilkin.github.io');
+
+                    if (filteredRepos.length === 0) {
+                        repoList.innerHTML += '<p>No repositories to display.</p>';
+                        return;
+                    }
+
+                    filteredRepos.forEach(repo => {
                         const repoDiv = document.createElement('div');
                         repoDiv.className = 'repo';
 
@@ -165,7 +171,6 @@
                 }
             }
 
-            // Run the fetch function
             fetchRepos();
         }
     </script>

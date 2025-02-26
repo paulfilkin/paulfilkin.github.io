@@ -12,31 +12,26 @@
             margin: 0;
             padding: 0;
         }
-
         .container {
-            max-width: 600px;
+            max-width: 800px;
             margin: 50px auto;
             background: white;
             padding: 20px;
             border-radius: 10px;
             box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
         }
-
         img {
             border-radius: 50%;
             width: 150px;
             border: 4px solid #333;
         }
-
         h1 {
             color: #333;
         }
-
         p {
             color: #666;
             font-size: 1.1em;
         }
-
         .buttons a {
             display: inline-block;
             margin: 10px;
@@ -48,9 +43,24 @@
             font-weight: bold;
             transition: 0.3s;
         }
-
         .buttons a:hover {
             background: #005bb5;
+        }
+        .repo-list {
+            text-align: left;
+            margin-top: 30px;
+        }
+        .repo {
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+        .repo h3 {
+            margin: 0;
+            font-size: 1.2em;
+        }
+        .repo p {
+            margin: 5px 0;
+            color: #555;
         }
     </style>
 </head>
@@ -59,14 +69,43 @@
     <div class="container">
         <img src="https://github.com/paulfilkin.png" alt="Paul Filkin">
         <h1>Paul Filkin</h1>
-        <p>Welcome to my GitHub Pages site... blah ... blah... blah</p>
+        <p>Welcome to my GitHub Pages site. I work with technology, automation, and localisation.</p>
 
         <div class="buttons">
             <a href="https://github.com/paulfilkin" target="_blank">GitHub</a>
-            <a href="https://multifarious.filkin.com/" target="_blank">multifarious</a>
+            <a href="https://multifarious.filkin.com/" target="_blank">Multifarious</a>
             <a href="https://filkin.com/" target="_blank">filkin.com</a>
         </div>
+
+        <div class="repo-list" id="repo-list">
+            <h2>My GitHub Repositories</h2>
+            <!-- Repositories will be injected here -->
+        </div>
     </div>
+
+    <script>
+        async function fetchRepos() {
+            try {
+                const response = await fetch('https://api.github.com/users/paulfilkin/repos');
+                const repos = await response.json();
+                const repoList = document.getElementById('repo-list');
+
+                repos.forEach(repo => {
+                    const repoDiv = document.createElement('div');
+                    repoDiv.className = 'repo';
+                    repoDiv.innerHTML = `
+                        <h3><a href="${repo.html_url}" target="_blank">${repo.name}</a></h3>
+                        <p>${repo.description || 'No description available.'}</p>
+                    `;
+                    repoList.appendChild(repoDiv);
+                });
+            } catch (error) {
+                console.error('Error fetching repositories:', error);
+            }
+        }
+
+        fetchRepos();
+    </script>
 
 </body>
 </html>

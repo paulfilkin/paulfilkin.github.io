@@ -6,77 +6,110 @@
     <title>Paul Filkin | GitHub Pages</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f4f4f4;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: #f6f8fa;
             margin: 0;
-            padding: 0;
+            padding: 20px;
+            color: #24292e;
         }
         .container {
             max-width: 800px;
-            margin: 50px auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
         }
-        img.profile-pic {
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .profile-pic {
             border-radius: 50%;
-            width: 150px;
-            border: 4px solid #333;
-        }
-        h1 {
-            color: #333;
-        }
-        p {
-            color: #666;
-            font-size: 1.1em;
+            width: 100px;
+            border: 2px solid #d1d5da;
         }
         .buttons a {
             display: inline-block;
-            margin: 10px;
-            padding: 10px 20px;
+            margin: 5px;
+            padding: 5px 10px;
             text-decoration: none;
-            color: white;
-            background: #0073e6;
-            border-radius: 5px;
-            font-weight: bold;
-            transition: 0.3s;
+            color: #fff;
+            background-color: #0366d6;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: 500;
         }
         .buttons a:hover {
-            background: #005bb5;
+            background-color: #005cc5;
         }
         .repo-list {
-            text-align: left;
-            margin-top: 30px;
+            list-style: none;
+            padding: 0;
         }
-        .repo {
-            border-bottom: 1px solid #ddd;
-            padding: 10px 0;
+        .repo-item {
+            background-color: #fff;
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+            padding: 16px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
         }
-        .repo h3 {
+        .repo-details {
+            flex-grow: 1;
+            margin-left: 10px;
+        }
+        .repo-title {
+            margin: 0 0 4px 0;
+            font-size: 18px;
+            color: #0366d6;
+        }
+        .repo-description {
             margin: 0;
-            font-size: 1.2em;
+            color: #586069;
+            font-size: 14px;
         }
-        .repo p {
-            margin: 5px 0;
-            color: #555;
+        .repo-meta {
+            color: #586069;
+            font-size: 12px;
+            display: flex;
+            gap: 10px;
+        }
+        .repo-meta span {
+            display: flex;
+            align-items: center;
+        }
+        .repo-meta .octicon {
+            width: 16px;
+            height: 16px;
+            margin-right: 4px;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+        .octicon-star {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill="%23586069" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/></svg>');
+        }
+        .octicon-fork {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill="%23586069" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75v-.878a2.25 2.25 0 10-1.5 0v.878a.252.252 0 01-.25.25h-4.5a.252.252 0 01-.25-.25v-.878a2.25 2.25 0 10-1.5 0zM5.25 8.25a.75.75 0 100 1.5.75.75 0 000-1.5zm6.75.75a.75.75 0 100-1.5.75.75 0 000 1.5zM3 10.25a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0zm6 0a1.5 1.5 0 113 0 1.5 1.5 0 01-3 0z"/></svg>');
+        }
+        .public-label {
+            background-color: #2cbe4e;
+            color: #fff;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 500;
         }
         .loading, .error {
-            color: #888;
+            color: #586069;
             font-style: italic;
+            text-align: center;
         }
         @media (max-width: 600px) {
-            .container {
-                margin: 20px;
-                padding: 15px;
+            .repo-item {
+                flex-direction: column;
+                align-items: flex-start;
             }
-            img.profile-pic {
-                width: 100px;
-            }
-            .buttons a {
-                display: block;
-                margin: 5px 0;
+            .repo-meta {
+                margin-top: 10px;
             }
         }
     </style>
@@ -84,27 +117,26 @@
 <body>
 
     <div class="container">
-        <img src="https://github.com/paulfilkin.png" alt="Paul Filkin" class="profile-pic" 
-             onerror="this.src='https://via.placeholder.com/150?text=Avatar';">
-        <h1>Paul Filkin</h1>
-        <p>Welcome to my GitHub Pages site. I work with technology, automation, and localisation.</p>
-
-        <div class="buttons">
-            <a href="https://github.com/paulfilkin" target="_blank">GitHub</a>
-            <a href="https://multifarious.filkin.com/" target="_blank">Multifarious</a>
-            <a href="https://filkin.com/" target="_blank">filkin.com</a>
+        <div class="header">
+            <img src="https://github.com/paulfilkin.png" alt="Paul Filkin" class="profile-pic" 
+                 onerror="this.src='https://via.placeholder.com/100?text=Avatar';">
+            <h1>Paul Filkin</h1>
+            <p>Welcome to my GitHub Pages site... blah... blah... blah</p>
+            <div class="buttons">
+                <a href="https://github.com/paulfilkin" target="_blank">GitHub</a>
+                <a href="https://multifarious.filkin.com/" target="_blank">Multifarious</a>
+                <a href="https://filkin.com/" target="_blank">filkin.com</a>
+            </div>
         </div>
 
         <div class="repo-list" id="repo-list">
-            <h2>My GitHub Repositories</h2>
             <p class="loading" id="loading">Loading repositories...</p>
-            <!-- Repositories will be injected here -->
         </div>
     </div>
 
     <noscript>
         <div class="container">
-            <p style="color: #e60000;">JavaScript is disabled. Please enable it to see my GitHub repositories, or visit <a href="https://github.com/paulfilkin">my GitHub profile</a> directly.</p>
+            <p style="color: #cb2431;">JavaScript is disabled. Please enable it to see my GitHub repositories, or visit <a href="https://github.com/paulfilkin">my GitHub profile</a> directly.</p>
         </div>
     </noscript>
 
@@ -137,7 +169,7 @@
                         return;
                     }
 
-                    // Filter out 'paulfilkin.github.io'
+                    // Filter out 'paulfilkin.github.io' (or adjust if this isn't the correct repo to exclude)
                     const filteredRepos = repos.filter(repo => repo.name !== 'paulfilkin.github.io');
 
                     if (filteredRepos.length === 0) {
@@ -145,25 +177,47 @@
                         return;
                     }
 
+                    const ul = document.createElement('ul');
+                    ul.className = 'repo-list';
                     filteredRepos.forEach(repo => {
-                        const repoDiv = document.createElement('div');
-                        repoDiv.className = 'repo';
+                        const li = document.createElement('li');
+                        li.className = 'repo-item';
 
-                        const repoLink = document.createElement('a');
-                        repoLink.href = repo.html_url;
-                        repoLink.target = '_blank';
-                        repoLink.textContent = repo.name;
+                        const details = document.createElement('div');
+                        details.className = 'repo-details';
 
-                        const repoTitle = document.createElement('h3');
-                        repoTitle.appendChild(repoLink);
+                        const title = document.createElement('a');
+                        title.href = repo.html_url;
+                        title.target = '_blank';
+                        title.className = 'repo-title';
+                        title.textContent = repo.name;
 
-                        const repoDesc = document.createElement('p');
-                        repoDesc.textContent = repo.description || 'No description available.';
+                        const description = document.createElement('p');
+                        description.className = 'repo-description';
+                        description.textContent = repo.description || 'No description available.';
 
-                        repoDiv.appendChild(repoTitle);
-                        repoDiv.appendChild(repoDesc);
-                        repoList.appendChild(repoDiv);
+                        const meta = document.createElement('div');
+                        meta.className = 'repo-meta';
+                        const stars = document.createElement('span');
+                        stars.innerHTML = '<span class="octicon octicon-star"></span>' + (repo.stargazers_count || 0);
+                        const forks = document.createElement('span');
+                        forks.innerHTML = '<span class="octicon octicon-fork"></span>' + (repo.forks_count || 0);
+
+                        meta.appendChild(stars);
+                        meta.appendChild(forks);
+
+                        const publicLabel = document.createElement('span');
+                        publicLabel.className = 'public-label';
+                        publicLabel.textContent = 'Public';
+
+                        details.appendChild(title);
+                        details.appendChild(description);
+                        li.appendChild(details);
+                        li.appendChild(publicLabel);
+                        li.appendChild(meta);
+                        ul.appendChild(li);
                     });
+                    repoList.appendChild(ul);
                 } catch (error) {
                     console.error('Error fetching repositories:', error);
                     loading.textContent = 'Failed to load repositories. Please try again later or visit my GitHub profile.';

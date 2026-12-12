@@ -65,7 +65,8 @@
       "tagline": "Manage Trados projects by describing what you want.",
       "blurb": "An MCP server that lets Claude Desktop drive Trados Studio, GroupShare and Language Cloud through the RWS PowerShell toolkits: projects, analysis, packages, TMs, termbases and workflow tasks.",
       "status": "Active",
-      "platform": "Claude Desktop, Trados"
+      "platform": "Claude Desktop, Trados",
+      "image": "icons/trados-powershell-mcp.png"
     }
   ],
 

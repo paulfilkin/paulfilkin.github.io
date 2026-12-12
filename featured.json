@@ -1,11 +1,11 @@
 {
-  "intro": "I build tools for translators and localisation teams, mostly around Trados Studio and Trados Cloud, and Windows apps for things I want done properly.  These are the projects worth your time.  Everything else on my GitHub is further down.",
+  "intro": "I build tools for fun, sometimes around Trados Studio and Trados Cloud, and sometimes just Windows apps for things I'd like! Maybe you'll find it interesting and maybe even helpful... happy for feedback anytime!",
 
   "howIWork": [
     "Every change starts as an issue, and the decisions made while planning it are recorded on that issue.",
     "Each repository has a project board, one branch per issue, and one pull request per change.",
     "Releases are versioned with a changelog, and downloads are on each repository's Releases page.",
-    "Designated Driver sets every repository up to this convention and keeps it there."
+    "I use Designated Driver to set every repository up to this convention and it helps me to try and keep it that way!"
   ],
   "howIWorkLink": { "label": "See Designated Driver", "repo": "designated-driver" },
 
@@ -25,7 +25,8 @@
       "tagline": "Terminology for translators.",
       "blurb": "Create, edit, search, convert and share termbases.  Works with Trados Studio .ttb, MultiTerm .sdltb and Trados Cloud termbases.",
       "status": "Active",
-      "platform": "Windows, Trados"
+      "platform": "Windows, Trados",
+      "image": "icons/vocabula.svg"
     },
     {
       "repo": "mycelia",
@@ -33,7 +34,8 @@
       "tagline": "Family trees, connected to their sources.",
       "blurb": "A Windows family tree program with GEDCOM 5.5.1 import and export, and an Assistant that can read and edit your tree and, through MCP servers, search record archives and catalogues.",
       "status": "In development",
-      "platform": "Windows"
+      "platform": "Windows",
+      "image": "icons/mycelia.svg"
     },
     {
       "repo": "HoboLibris",
@@ -51,20 +53,11 @@
       "blurb": "A Trados Studio 2026 plugin that splits each plural and gender select into one whole-sentence segment per form the target language needs, protects the syntax and reassembles the message.",
       "status": "Active",
       "platform": "Trados Studio 2026",
+      "image": "icons/multifarious-icu.png",
       "links": [
         { "label": "Documentation", "url": "https://multifarious.filkin.com/product/icu-support/" },
         { "label": "AppStore", "url": "https://appstore.rws.com/plugin/490" }
       ]
-    },
-    {
-      "repo": "trados-icu-expansion",
-      "private": true,
-      "title": "ICU Message Expansion for Trados Cloud",
-      "tagline": "The same ICU expansion, as a Trados Cloud application.",
-      "blurb": "Expands each plural, selectordinal and grammatical select into one segment per form the target languages require, seeded with source text.  Trados Cloud's own target file generation reassembles the message.",
-      "status": "In development",
-      "platform": "Trados Cloud",
-      "links": []
     },
     {
       "repo": "Trados-Powershell-MCP",
@@ -73,14 +66,6 @@
       "blurb": "An MCP server that lets Claude Desktop drive Trados Studio, GroupShare and Language Cloud through the RWS PowerShell toolkits: projects, analysis, packages, TMs, termbases and workflow tasks.",
       "status": "Active",
       "platform": "Claude Desktop, Trados"
-    },
-    {
-      "repo": "Localyzer-Connect-for-Trados",
-      "title": "Localyzer Connect for Trados",
-      "tagline": "Previews for Trados Cloud and .pxml files in Trados Studio.",
-      "blurb": "A Trados Studio plugin that integrates with Lingoport's Localyzer platform.  Two release lines: 1.x for Trados Studio 2024 and 2.x for Trados Studio 2026.",
-      "status": "Maintained",
-      "platform": "Trados Studio 2024, 2026"
     }
   ],
 
@@ -88,7 +73,7 @@
     {
       "title": "Trados and localisation",
       "repos": [
-        "cleanSlate", "tradosClarity", "MultilingualXML-Reference", "SQLite-Shorts", "TM-Fusion",
+        "Localyzer-Connect-for-Trados", "cleanSlate", "tradosClarity", "MultilingualXML-Reference", "SQLite-Shorts", "TM-Fusion",
         "trados-deployment-addon", "trados-integration", "trados-integration-azure", "Trados-Spring-Cleaned-Apps"
       ]
     },

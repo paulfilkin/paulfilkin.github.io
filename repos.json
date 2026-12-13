@@ -1,6 +1,20 @@
 {
   "repos": [
     {
+      "name": "DVT-Reminder",
+      "url": "https://github.com/paulfilkin/DVT-Reminder",
+      "description": "",
+      "homepage": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-13T07:08:00Z",
+      "release": null
+    },
+    {
       "name": "vocabula",
       "url": "https://github.com/paulfilkin/vocabula",
       "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",

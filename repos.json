@@ -1,6 +1,25 @@
 {
   "repos": [
     {
+      "name": "vocabula",
+      "url": "https://github.com/paulfilkin/vocabula",
+      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
+      "homepage": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-13T01:44:06Z",
+      "release": {
+        "tag": "v0.1.7",
+        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.7",
+        "date": "2026-12-02T08:20:55Z",
+        "prerelease": false
+      }
+    },
+    {
       "name": "designated-driver",
       "url": "https://github.com/paulfilkin/designated-driver",
       "description": "Sets up GitHub repositories for a personal account to one convention, keeps them to it, and walks the day-to-day Git workflow.",
@@ -16,25 +35,6 @@
         "tag": "v0.11.1",
         "url": "https://github.com/paulfilkin/designated-driver/releases/tag/v0.11.1",
         "date": "2026-12-11T17:50:00Z",
-        "prerelease": false
-      }
-    },
-    {
-      "name": "vocabula",
-      "url": "https://github.com/paulfilkin/vocabula",
-      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
-      "homepage": "",
-      "language": "C#",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-06T01:44:22Z",
-      "release": {
-        "tag": "v0.1.7",
-        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.7",
-        "date": "2026-12-02T08:20:55Z",
         "prerelease": false
       }
     },

@@ -11,8 +11,32 @@
       "forks": 0,
       "fork": false,
       "archived": false,
-      "pushed": "2026-12-13T07:08:00Z",
-      "release": null
+      "pushed": "2026-12-15T19:55:32Z",
+      "release": {
+        "tag": "v1.5.0",
+        "url": "https://github.com/paulfilkin/DVT-Reminder/releases/tag/v1.5.0",
+        "date": "2026-12-15T19:56:21Z",
+        "prerelease": false
+      }
+    },
+    {
+      "name": "designated-driver",
+      "url": "https://github.com/paulfilkin/designated-driver",
+      "description": "Sets up GitHub repositories for a personal account to one convention, keeps them to it, and walks the day-to-day Git workflow.",
+      "homepage": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-14T20:10:14Z",
+      "release": {
+        "tag": "v0.12.0",
+        "url": "https://github.com/paulfilkin/designated-driver/releases/tag/v0.12.0",
+        "date": "2026-12-14T19:58:44Z",
+        "prerelease": false
+      }
     },
     {
       "name": "vocabula",
@@ -30,25 +54,6 @@
         "tag": "v0.1.7",
         "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.7",
         "date": "2026-12-02T08:20:55Z",
-        "prerelease": false
-      }
-    },
-    {
-      "name": "designated-driver",
-      "url": "https://github.com/paulfilkin/designated-driver",
-      "description": "Sets up GitHub repositories for a personal account to one convention, keeps them to it, and walks the day-to-day Git workflow.",
-      "homepage": "",
-      "language": "C#",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-11T21:29:14Z",
-      "release": {
-        "tag": "v0.11.1",
-        "url": "https://github.com/paulfilkin/designated-driver/releases/tag/v0.11.1",
-        "date": "2026-12-11T17:50:00Z",
         "prerelease": false
       }
     },

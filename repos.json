@@ -1,6 +1,39 @@
 {
   "repos": [
     {
+      "name": "multifarious-support",
+      "url": "https://github.com/paulfilkin/multifarious-support",
+      "description": "Support for the multifarious tools: report a problem or ask a question",
+      "homepage": "https://multifarious.filkin.com/l10n-x/",
+      "language": "",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-16T10:15:27Z",
+      "release": null
+    },
+    {
+      "name": "designated-driver",
+      "url": "https://github.com/paulfilkin/designated-driver",
+      "description": "Sets up GitHub repositories for a personal account to one convention, keeps them to it, and walks the day-to-day Git workflow.",
+      "homepage": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-16T09:49:25Z",
+      "release": {
+        "tag": "v0.13.0",
+        "url": "https://github.com/paulfilkin/designated-driver/releases/tag/v0.13.0",
+        "date": "2026-12-16T09:51:11Z",
+        "prerelease": false
+      }
+    },
+    {
       "name": "DVT-Reminder",
       "url": "https://github.com/paulfilkin/DVT-Reminder",
       "description": "",
@@ -16,25 +49,6 @@
         "tag": "v1.5.0",
         "url": "https://github.com/paulfilkin/DVT-Reminder/releases/tag/v1.5.0",
         "date": "2026-12-15T19:56:21Z",
-        "prerelease": false
-      }
-    },
-    {
-      "name": "designated-driver",
-      "url": "https://github.com/paulfilkin/designated-driver",
-      "description": "Sets up GitHub repositories for a personal account to one convention, keeps them to it, and walks the day-to-day Git workflow.",
-      "homepage": "",
-      "language": "C#",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-14T20:10:14Z",
-      "release": {
-        "tag": "v0.12.0",
-        "url": "https://github.com/paulfilkin/designated-driver/releases/tag/v0.12.0",
-        "date": "2026-12-14T19:58:44Z",
         "prerelease": false
       }
     },

@@ -1,20 +1,6 @@
 {
   "repos": [
     {
-      "name": "Trados-AI-Monitor",
-      "url": "https://github.com/paulfilkin/Trados-AI-Monitor",
-      "description": "",
-      "homepage": "",
-      "language": "C#",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-22T23:22:47Z",
-      "release": null
-    },
-    {
       "name": "multifarious-support",
       "url": "https://github.com/paulfilkin/multifarious-support",
       "description": "Support for the multifarious tools: report a problem or ask a question",
@@ -25,8 +11,37 @@
       "forks": 0,
       "fork": false,
       "archived": false,
-      "pushed": "2026-12-21T22:25:32Z",
+      "pushed": "2026-12-23T16:50:53Z",
       "release": null
+    },
+    {
+      "name": "Trados-AI-Monitor",
+      "url": "https://github.com/paulfilkin/Trados-AI-Monitor",
+      "description": "See what Trados Studio's AI calls cost. Records calls to OpenAI, Anthropic and Google Gemini with their tokens and cost.",
+      "homepage": "https://multifarious.filkin.com/l10n-x/trados-ai-monitor/",
+      "language": "C#",
+      "topics": [
+        "anthropic",
+        "dotnet",
+        "gemini",
+        "llm-cost",
+        "openai",
+        "trados-studio",
+        "translation",
+        "windows",
+        "wpf"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-23T15:39:48Z",
+      "release": {
+        "tag": "v2.0.0",
+        "url": "https://github.com/paulfilkin/Trados-AI-Monitor/releases/tag/v2.0.0",
+        "date": "2026-12-23T14:50:16Z",
+        "prerelease": false
+      }
     },
     {
       "name": "designated-driver",
@@ -35,7 +50,7 @@
       "homepage": "",
       "language": "C#",
       "topics": [],
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "fork": false,
       "archived": false,
@@ -50,10 +65,13 @@
     {
       "name": "DVT-Reminder",
       "url": "https://github.com/paulfilkin/DVT-Reminder",
-      "description": "",
-      "homepage": "",
+      "description": "A simple Windows desktop application that reminds you to move regularly, helping reduce the risk of Deep Vein Thrombosis (DVT) during long periods of sitting.",
+      "homepage": "https://multifarious.filkin.com/l10n-x/dvt-reminder/",
       "language": "C#",
-      "topics": [],
+      "topics": [
+        "health",
+        "healthcare"
+      ],
       "stars": 0,
       "forks": 0,
       "fork": false,
@@ -119,7 +137,7 @@
         "windows",
         "wpf"
       ],
-      "stars": 4,
+      "stars": 3,
       "forks": 0,
       "fork": false,
       "archived": false,

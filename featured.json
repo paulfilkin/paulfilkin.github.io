@@ -75,7 +75,7 @@
       "title": "Trados and localisation",
       "repos": [
         "Localyzer-Connect-for-Trados", "cleanSlate", "tradosClarity", "MultilingualXML-Reference", "SQLite-Shorts", "TM-Fusion",
-        "trados-deployment-addon", "trados-integration", "trados-integration-azure", "Trados-Spring-Cleaned-Apps"
+        "trados-deployment-addon", "trados-integration", "trados-integration-azure", "Trados-AI-Monitor", "Trados-Spring-Cleaned-Apps"
       ]
     },
     {

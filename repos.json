@@ -1,6 +1,25 @@
 {
   "repos": [
     {
+      "name": "vocabula",
+      "url": "https://github.com/paulfilkin/vocabula",
+      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
+      "homepage": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-24T21:30:44Z",
+      "release": {
+        "tag": "v0.1.8",
+        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.8",
+        "date": "2026-12-24T21:31:04Z",
+        "prerelease": false
+      }
+    },
+    {
       "name": "multifarious-support",
       "url": "https://github.com/paulfilkin/multifarious-support",
       "description": "Support for the multifarious tools: report a problem or ask a question",
@@ -81,25 +100,6 @@
         "tag": "v1.5.0",
         "url": "https://github.com/paulfilkin/DVT-Reminder/releases/tag/v1.5.0",
         "date": "2026-12-15T19:56:21Z",
-        "prerelease": false
-      }
-    },
-    {
-      "name": "vocabula",
-      "url": "https://github.com/paulfilkin/vocabula",
-      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
-      "homepage": "",
-      "language": "C#",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-13T01:44:06Z",
-      "release": {
-        "tag": "v0.1.7",
-        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.7",
-        "date": "2026-12-02T08:20:55Z",
         "prerelease": false
       }
     },

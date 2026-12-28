@@ -1,6 +1,35 @@
 {
   "repos": [
     {
+      "name": "Trados-AI-Monitor",
+      "url": "https://github.com/paulfilkin/Trados-AI-Monitor",
+      "description": "See what Trados Studio's AI calls cost. Records calls to OpenAI, Anthropic and Google Gemini with their tokens and cost.",
+      "homepage": "https://multifarious.filkin.com/l10n-x/trados-ai-monitor/",
+      "language": "C#",
+      "topics": [
+        "anthropic",
+        "dotnet",
+        "gemini",
+        "llm-cost",
+        "openai",
+        "trados-studio",
+        "translation",
+        "windows",
+        "wpf"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-28T00:25:57Z",
+      "release": {
+        "tag": "v2.0.0",
+        "url": "https://github.com/paulfilkin/Trados-AI-Monitor/releases/tag/v2.0.0",
+        "date": "2026-12-23T14:50:16Z",
+        "prerelease": false
+      }
+    },
+    {
       "name": "vocabula",
       "url": "https://github.com/paulfilkin/vocabula",
       "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
@@ -11,11 +40,11 @@
       "forks": 0,
       "fork": false,
       "archived": false,
-      "pushed": "2026-12-26T23:02:02Z",
+      "pushed": "2026-12-27T15:53:25Z",
       "release": {
-        "tag": "v0.1.9",
-        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.9",
-        "date": "2026-12-26T23:02:40Z",
+        "tag": "v0.1.10",
+        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.10",
+        "date": "2026-12-27T13:49:10Z",
         "prerelease": false
       }
     },
@@ -51,35 +80,6 @@
       "archived": false,
       "pushed": "2026-12-23T16:50:53Z",
       "release": null
-    },
-    {
-      "name": "Trados-AI-Monitor",
-      "url": "https://github.com/paulfilkin/Trados-AI-Monitor",
-      "description": "See what Trados Studio's AI calls cost. Records calls to OpenAI, Anthropic and Google Gemini with their tokens and cost.",
-      "homepage": "https://multifarious.filkin.com/l10n-x/trados-ai-monitor/",
-      "language": "C#",
-      "topics": [
-        "anthropic",
-        "dotnet",
-        "gemini",
-        "llm-cost",
-        "openai",
-        "trados-studio",
-        "translation",
-        "windows",
-        "wpf"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-23T15:39:48Z",
-      "release": {
-        "tag": "v2.0.0",
-        "url": "https://github.com/paulfilkin/Trados-AI-Monitor/releases/tag/v2.0.0",
-        "date": "2026-12-23T14:50:16Z",
-        "prerelease": false
-      }
     },
     {
       "name": "DVT-Reminder",

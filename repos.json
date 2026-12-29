@@ -1,6 +1,67 @@
 {
   "repos": [
     {
+      "name": "vocabulaLab",
+      "url": "https://github.com/paulfilkin/vocabulaLab",
+      "description": "Find out whether your termbase is right, whether translations follow it, and whether it helps an LLM. An MCP server for terminology work and research on vocabula's termbases.",
+      "homepage": "",
+      "language": "C#",
+      "topics": [
+        "llm",
+        "localization",
+        "machine-translation",
+        "mcp-server",
+        "termbase",
+        "terminology",
+        "trados",
+        "translation"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-28T22:50:35Z",
+      "release": {
+        "tag": "v0.9.1",
+        "url": "https://github.com/paulfilkin/vocabulaLab/releases/tag/v0.9.1",
+        "date": "2026-12-28T22:52:27Z",
+        "prerelease": false
+      }
+    },
+    {
+      "name": "multifarious-support",
+      "url": "https://github.com/paulfilkin/multifarious-support",
+      "description": "Support for the multifarious tools: report a problem or ask a question",
+      "homepage": "https://multifarious.filkin.com/l10n-x/",
+      "language": "",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-28T18:19:39Z",
+      "release": null
+    },
+    {
+      "name": "vocabula",
+      "url": "https://github.com/paulfilkin/vocabula",
+      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
+      "homepage": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 2,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-28T13:58:45Z",
+      "release": {
+        "tag": "v0.1.11",
+        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.11",
+        "date": "2026-12-28T13:06:49Z",
+        "prerelease": false
+      }
+    },
+    {
       "name": "Trados-AI-Monitor",
       "url": "https://github.com/paulfilkin/Trados-AI-Monitor",
       "description": "See what Trados Studio's AI calls cost. Records calls to OpenAI, Anthropic and Google Gemini with their tokens and cost.",
@@ -30,25 +91,6 @@
       }
     },
     {
-      "name": "vocabula",
-      "url": "https://github.com/paulfilkin/vocabula",
-      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
-      "homepage": "",
-      "language": "C#",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-27T15:53:25Z",
-      "release": {
-        "tag": "v0.1.10",
-        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.10",
-        "date": "2026-12-27T13:49:10Z",
-        "prerelease": false
-      }
-    },
-    {
       "name": "designated-driver",
       "url": "https://github.com/paulfilkin/designated-driver",
       "description": "Sets up GitHub repositories for a personal account to one convention, keeps them to it, and walks the day-to-day Git workflow.",
@@ -66,20 +108,6 @@
         "date": "2026-12-25T23:01:52Z",
         "prerelease": false
       }
-    },
-    {
-      "name": "multifarious-support",
-      "url": "https://github.com/paulfilkin/multifarious-support",
-      "description": "Support for the multifarious tools: report a problem or ask a question",
-      "homepage": "https://multifarious.filkin.com/l10n-x/",
-      "language": "",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-23T16:50:53Z",
-      "release": null
     },
     {
       "name": "DVT-Reminder",

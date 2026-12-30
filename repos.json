@@ -1,6 +1,25 @@
 {
   "repos": [
     {
+      "name": "vocabula",
+      "url": "https://github.com/paulfilkin/vocabula",
+      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
+      "homepage": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 2,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed": "2026-12-29T23:02:00Z",
+      "release": {
+        "tag": "v0.1.12",
+        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.12",
+        "date": "2026-12-29T23:02:40Z",
+        "prerelease": false
+      }
+    },
+    {
       "name": "vocabulaLab",
       "url": "https://github.com/paulfilkin/vocabulaLab",
       "description": "Find out whether your termbase is right, whether translations follow it, and whether it helps an LLM. An MCP server for terminology work and research on vocabula's termbases.",
@@ -41,25 +60,6 @@
       "archived": false,
       "pushed": "2026-12-28T18:19:39Z",
       "release": null
-    },
-    {
-      "name": "vocabula",
-      "url": "https://github.com/paulfilkin/vocabula",
-      "description": "Terminology for translators: create, edit, search, convert and share termbases (.ttb, .sdltb, Trados Cloud) on Windows.",
-      "homepage": "",
-      "language": "C#",
-      "topics": [],
-      "stars": 2,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed": "2026-12-28T13:58:45Z",
-      "release": {
-        "tag": "v0.1.11",
-        "url": "https://github.com/paulfilkin/vocabula/releases/tag/v0.1.11",
-        "date": "2026-12-28T13:06:49Z",
-        "prerelease": false
-      }
     },
     {
       "name": "Trados-AI-Monitor",

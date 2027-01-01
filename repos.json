@@ -5,13 +5,13 @@
       "url": "https://github.com/paulfilkin/multifariousInstaller",
       "description": "Builds Windows installers from Inno Setup scripts (.iss) without needing Inno Setup: a script editor, a command-line compiler and its own setup engine.",
       "homepage": "",
-      "language": "Inno Setup",
+      "language": "C#",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "fork": false,
       "archived": false,
-      "pushed": "2026-12-31T09:18:33Z",
+      "pushed": "2027-01-01T09:51:05Z",
       "release": null
     },
     {
